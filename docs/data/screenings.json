@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-16T16:56:37.650419+00:00",
+  "generated_at": "2026-12-17T12:43:20.085847+00:00",
   "classic_before_year": 2006,
   "venues": [
     {
       "id": "pcc",
       "name": "Prince Charles Cinema",
       "url": "https://princecharlescinema.com/whats-on/",
-      "films": 291,
-      "screenings": 608
+      "films": 292,
+      "screenings": 612
     },
     {
       "id": "castle",
       "name": "The Castle Cinema",
       "url": "https://thecastlecinema.com/listings/",
       "films": 13,
-      "screenings": 62
+      "screenings": 57
     },
     {
       "id": "genesis",
       "name": "Genesis Cinema",
       "url": "https://www.genesiscinema.co.uk/whatson",
       "films": 18,
-      "screenings": 302
+      "screenings": 294
     },
     {
       "id": "barbican",
       "name": "Barbican",
       "url": "https://www.barbican.org.uk/whats-on/cinema",
       "films": 12,
-      "screenings": 72
+      "screenings": 66
     },
     {
       "id": "ica",
       "name": "ICA",
       "url": "https://www.ica.art/films",
-      "films": 40,
-      "screenings": 97
+      "films": 38,
+      "screenings": 92
     },
     {
       "id": "phoenix",
       "name": "Phoenix Cinema",
       "url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn",
       "films": 34,
-      "screenings": 93
+      "screenings": 90
     },
     {
       "id": "rio",
       "name": "Rio Cinema",
       "url": "https://riocinema.org.uk/Rio.dll/WhatsOn",
-      "films": 34,
-      "screenings": 131
+      "films": 38,
+      "screenings": 132
     },
     {
       "id": "garden",
@@ -62,11 +62,261 @@
       "id": "bfi",
       "name": "BFI Southbank",
       "url": "https://whatson.bfi.org.uk/",
-      "films": 131,
-      "screenings": 389
+      "films": 128,
+      "screenings": 379
     }
   ],
   "films": [
+    {
+      "title": "The Apartment",
+      "year": 1960,
+      "director": "Billy Wilder",
+      "runtime": "125mins",
+      "country": "USA",
+      "certificate": "PG",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/3811362.jpg",
+      "film_url": "https://princecharlescinema.com/film/3811362/the-apartment/",
+      "synopsis": "Insurance worker C.C. Baxter (Jack Lemmon) lends his Upper West Side apartment to company bosses to use for extramarital affairs. When his manager Mr. Sheldrake (Fred MacMurray) begins using Baxter's apartment in exchange for promoting him, Baxter is disappointed to learn that Sheldrake's mistress is Fran Kubelik (Shirley MacLaine), the elevator girl at work whom Baxter is interested in himself. Soon Baxter must decide between the girl he loves and the advancement of his career.",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2026-12-17",
+          "time": "12:40",
+          "display_time": "12:40 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628138/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-31",
+          "time": "13:15",
+          "display_time": "1:15 pm",
+          "booking_url": null,
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": true
+        }
+      ],
+      "venue": "pcc",
+      "classic": true
+    },
+    {
+      "title": "It's A Wonderful Life",
+      "year": 1946,
+      "director": "Frank Capra",
+      "runtime": "130mins",
+      "country": "USA",
+      "certificate": "U",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/115300.jpg",
+      "film_url": "https://princecharlescinema.com/film/115300/its-a-wonderful-life/",
+      "synopsis": "Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge ­ but Clarence, his guardian angel, intervenes and shows George what his beloved hometown of Bedford Falls would be like without him.",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2026-12-17",
+          "time": "15:00",
+          "display_time": "3:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628136/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-17",
+          "time": "20:25",
+          "display_time": "8:25 pm",
+          "booking_url": null,
+          "formats": [],
+          "sold_out": true
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-18",
+          "time": "15:00",
+          "display_time": "3:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628146/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628141/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-19",
+          "time": "12:05",
+          "display_time": "12:05 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628142/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-19",
+          "time": "17:25",
+          "display_time": "5:25 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628143/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-20",
+          "time": "14:25",
+          "display_time": "2:25 pm",
+          "booking_url": null,
+          "formats": [],
+          "sold_out": true
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-20",
+          "time": "20:05",
+          "display_time": "8:05 pm",
+          "booking_url": null,
+          "formats": [],
+          "sold_out": true
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-21",
+          "time": "14:45",
+          "display_time": "2:45 pm",
+          "booking_url": null,
+          "formats": [],
+          "sold_out": true
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-21",
+          "time": "18:05",
+          "display_time": "6:05 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628182/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-22",
+          "time": "11:45",
+          "display_time": "11:45 am",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628180/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628181/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-23",
+          "time": "11:45",
+          "display_time": "11:45 am",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628179/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-23",
+          "time": "17:35",
+          "display_time": "5:35 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628178/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-24",
+          "time": "18:05",
+          "display_time": "6:05 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628177/",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "pcc",
+      "classic": true
+    },
+    {
+      "title": "Angel's Egg",
+      "year": 1985,
+      "director": "Mamoru Oshii",
+      "runtime": "71mins",
+      "country": "Japan",
+      "certificate": "12A",
+      "poster": "https://cdn.taposapp.com/poster/600x900/afBZeJ-2BYldxaaJ2LJg7Njyh2XHMiPu36duKRMuxeE.jpg",
+      "film_url": "https://princecharlescinema.com/film/31617401/angels-egg/",
+      "synopsis": "In an underwater city, a young girl takes care of a large egg she holds carefully in her arms. A boy with a gun arrives in search of a bird he saw in his dream. At first, it seems as if feelings of sympathy are developing between the two. Forty years after the film’s original release, Anime Limited is proud to present an all-new 4K restoration of the film, supervised by director Mamoru Oshii, in cinemas nationwide for the very first time. The film is a creative collaboration between acclaimed director Mamoru Oshii (Ghost in the Shell), who wrote and directed the feature, and revered artist Yos",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2026-12-17",
+          "time": "15:30",
+          "display_time": "3:30 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628137/",
+          "formats": [
+            "4K",
+            "SUB"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-27",
+          "time": "11:15",
+          "display_time": "11:15 am",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628430/",
+          "formats": [
+            "4K",
+            "SUB"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-01-18",
+          "time": "12:00",
+          "display_time": "12:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628724/",
+          "formats": [
+            "4K",
+            "SUB"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-01-31",
+          "time": "17:10",
+          "display_time": "5:10 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628913/",
+          "formats": [
+            "4K",
+            "SUB"
+          ],
+          "sold_out": false
+        }
+      ],
+      "venue": "pcc",
+      "classic": true
+    },
     {
       "title": "The Muppet Christmas Carol",
       "year": 1992,
@@ -78,17 +328,6 @@
       "film_url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
       "synopsis": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award® winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart --",
       "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-16",
-          "time": "17:30",
-          "display_time": "5:30 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628127/",
-          "formats": [
-            "Sing Along"
-          ],
-          "sold_out": false
-        },
         {
           "venue": "pcc",
           "date": "2026-12-17",
@@ -149,11 +388,11 @@
           "date": "2026-12-19",
           "time": "17:45",
           "display_time": "5:45 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628155/",
+          "booking_url": null,
           "formats": [
             "Sing Along"
           ],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "pcc",
@@ -323,157 +562,40 @@
       "classic": true
     },
     {
-      "title": "It's A Wonderful Life",
-      "year": 1946,
-      "director": "Frank Capra",
-      "runtime": "130mins",
+      "title": "Elf",
+      "year": 2003,
+      "director": "Jon Favreau",
+      "runtime": "97mins",
       "country": "USA",
-      "certificate": "U",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/115300.jpg",
-      "film_url": "https://princecharlescinema.com/film/115300/its-a-wonderful-life/",
-      "synopsis": "Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge ­ but Clarence, his guardian angel, intervenes and shows George what his beloved hometown of Bedford Falls would be like without him.",
+      "certificate": "PG",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/13427159.jpg",
+      "film_url": "https://princecharlescinema.com/film/13427159/elf/",
+      "synopsis": "Buddy (Will Ferrell) was accidentally transported to the North Pole as a toddler and raised to adulthood among Santa's elves. Unable to shake the feeling that he doesn't fit in, the adult Buddy travels to New York, in full elf uniform, in search of his real father. As it happens, this is Walter Hobbs (James Caan), a cynical businessman. After a DNA test proves this, Walter reluctantly attempts to start a relationship with the childlike Buddy with increasingly chaotic results.",
       "screenings": [
         {
           "venue": "pcc",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "pcc",
           "date": "2026-12-17",
-          "time": "15:00",
-          "display_time": "3:00 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628136/",
+          "time": "18:05",
+          "display_time": "6:05 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628131/",
           "formats": [],
           "sold_out": false
         },
         {
           "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "20:25",
-          "display_time": "8:25 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-18",
-          "time": "15:00",
-          "display_time": "3:00 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628146/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628141/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time": "12:05",
           "display_time": "12:05 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628142/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-19",
-          "time": "17:25",
-          "display_time": "5:25 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628143/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-20",
-          "time": "14:25",
-          "display_time": "2:25 pm",
           "booking_url": null,
           "formats": [],
           "sold_out": true
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-20",
-          "time": "20:05",
-          "display_time": "8:05 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-21",
-          "time": "14:45",
-          "display_time": "2:45 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-21",
-          "time": "18:05",
-          "display_time": "6:05 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628182/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-22",
-          "time": "11:45",
-          "display_time": "11:45 am",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628180/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628181/",
-          "formats": [],
-          "sold_out": false
         },
         {
           "venue": "pcc",
           "date": "2026-12-23",
-          "time": "11:45",
-          "display_time": "11:45 am",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628179/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-23",
-          "time": "17:35",
-          "display_time": "5:35 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628178/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-24",
-          "time": "18:05",
-          "display_time": "6:05 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628177/",
+          "time": "12:30",
+          "display_time": "12:30 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628197/",
           "formats": [],
           "sold_out": false
         }
@@ -482,72 +604,46 @@
       "classic": true
     },
     {
-      "title": "Eyes Wide Shut",
-      "year": 1999,
-      "director": "Stanley Kubrick",
-      "runtime": "159mins",
-      "country": "UK, USA",
-      "certificate": "18",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/14138710.jpg",
-      "film_url": "https://princecharlescinema.com/film/14138710/eyes-wide-shut/",
-      "synopsis": "Stanley Kubrick's daring last film is many things. It is a compelling psychosexual journey. A haunting dreamscape. A riveting tale of suspense. A major milestone in the careers of stars Tom Cruise and Nicole Kidman. And \"a worthy final chapter to a great director's career\" (Roger Ebert). Cruise plays Dr William Hartford, who plunges into an erotic foray that threatens his marriage - and may even ensnare him in a lurid murder mystery - after his wife's (Kidman) admission of sexual longings. As the story sweeps from doubt and fear to self-discovery and reconciliation, Kubrick orchestrates it wit",
-      "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-16",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": null,
-          "formats": [
-            "35mm"
-          ],
-          "sold_out": true
-        }
-      ],
-      "venue": "pcc",
-      "classic": true
-    },
-    {
-      "title": "The Holdovers",
-      "year": 2023,
-      "director": "Alexander Payne",
-      "runtime": "134mins",
+      "title": "Solve Along A Murder She Wrote",
+      "year": 1984,
+      "director": "Various",
+      "runtime": "120mins",
       "country": "USA",
-      "certificate": "15",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/30454934.jpg",
-      "film_url": "https://princecharlescinema.com/film/30454934/the-holdovers/",
-      "synopsis": "From acclaimed director Alexander Payne, THE HOLDOVERS follows a curmudgeonly instructor (Paul Giamatti) at a prestigious American school who is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually he forms an unlikely bond with one of them -- a damaged, brainy troublemaker (newcomer Dominic Sessa) -- and with the school’s head cook, who has just lost a son in Vietnam (Da’Vine Joy Randolph).",
+      "certificate": "18",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/11246659.jpg",
+      "film_url": "https://princecharlescinema.com/film/11246659/solve-along-a-murder-she-wrote/",
+      "synopsis": "Cult hit event Solve-Along-A-Murder-She-Wrote returns to the Prince Charles Cinema with an interactive screening of a classic Murder, She Wrote episode. Watch as Cabot Cove gets caught up in a murder mystery only JB Fletcher (or you!) can solve! Solve-Along-A-Murder-She-Wrote is a unique and hilarious night featuring games, prizes and audience participation, with special permission from NBC Universal Television. See the show Time Out rated one of 2021 and 2019’s 50 Great Nights Out in London that has played to sell-out audiences across the UK and Australia. Hosted by super-fan Tim Benzie, Solv",
       "screenings": [
         {
           "venue": "pcc",
-          "date": "2026-12-16",
-          "time": "20:50",
-          "display_time": "8:50 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628129/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-22",
-          "time": "20:50",
-          "display_time": "8:50 pm",
+          "date": "2026-12-17",
+          "time": "20:45",
+          "display_time": "8:45 pm",
           "booking_url": null,
           "formats": [],
           "sold_out": true
         },
         {
           "venue": "pcc",
-          "date": "2026-12-26",
-          "time": "14:20",
-          "display_time": "2:20 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628534/",
+          "date": "2027-01-28",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628874/",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-04",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629303/",
           "formats": [],
           "sold_out": false
         }
       ],
       "venue": "pcc",
-      "classic": false
+      "classic": true
     },
     {
       "title": "Home Alone",
@@ -560,15 +656,6 @@
       "film_url": "https://princecharlescinema.com/film/13537438/home-alone/",
       "synopsis": "When bratty 8-year-old Kevin McCallister (Macaulay Culkin) acts out the night before a family trip to Paris, his mother (Catherine O'Hara) makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men (Joe Pesci, Daniel Stern) plan to rob the McCallister residence, and that he alone must protect the family home.",
       "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "12:25",
-          "display_time": "12:25 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628135/",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "pcc",
           "date": "2026-12-18",
@@ -631,190 +718,6 @@
           "booking_url": null,
           "formats": [],
           "sold_out": true
-        }
-      ],
-      "venue": "pcc",
-      "classic": true
-    },
-    {
-      "title": "The Apartment",
-      "year": 1960,
-      "director": "Billy Wilder",
-      "runtime": "125mins",
-      "country": "USA",
-      "certificate": "PG",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/3811362.jpg",
-      "film_url": "https://princecharlescinema.com/film/3811362/the-apartment/",
-      "synopsis": "Insurance worker C.C. Baxter (Jack Lemmon) lends his Upper West Side apartment to company bosses to use for extramarital affairs. When his manager Mr. Sheldrake (Fred MacMurray) begins using Baxter's apartment in exchange for promoting him, Baxter is disappointed to learn that Sheldrake's mistress is Fran Kubelik (Shirley MacLaine), the elevator girl at work whom Baxter is interested in himself. Soon Baxter must decide between the girl he loves and the advancement of his career.",
-      "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "12:40",
-          "display_time": "12:40 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628138/",
-          "formats": [
-            "35mm"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-31",
-          "time": "13:15",
-          "display_time": "1:15 pm",
-          "booking_url": null,
-          "formats": [
-            "35mm"
-          ],
-          "sold_out": true
-        }
-      ],
-      "venue": "pcc",
-      "classic": true
-    },
-    {
-      "title": "Angel's Egg",
-      "year": 1985,
-      "director": "Mamoru Oshii",
-      "runtime": "71mins",
-      "country": "Japan",
-      "certificate": "12A",
-      "poster": "https://cdn.taposapp.com/poster/600x900/afBZeJ-2BYldxaaJ2LJg7Njyh2XHMiPu36duKRMuxeE.jpg",
-      "film_url": "https://princecharlescinema.com/film/31617401/angels-egg/",
-      "synopsis": "In an underwater city, a young girl takes care of a large egg she holds carefully in her arms. A boy with a gun arrives in search of a bird he saw in his dream. At first, it seems as if feelings of sympathy are developing between the two. Forty years after the film’s original release, Anime Limited is proud to present an all-new 4K restoration of the film, supervised by director Mamoru Oshii, in cinemas nationwide for the very first time. The film is a creative collaboration between acclaimed director Mamoru Oshii (Ghost in the Shell), who wrote and directed the feature, and revered artist Yos",
-      "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "15:30",
-          "display_time": "3:30 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628137/",
-          "formats": [
-            "4K",
-            "SUB"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-27",
-          "time": "11:15",
-          "display_time": "11:15 am",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628430/",
-          "formats": [
-            "4K",
-            "SUB"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2027-01-18",
-          "time": "12:00",
-          "display_time": "12:00 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628724/",
-          "formats": [
-            "4K",
-            "SUB"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2027-01-31",
-          "time": "17:10",
-          "display_time": "5:10 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628913/",
-          "formats": [
-            "4K",
-            "SUB"
-          ],
-          "sold_out": false
-        }
-      ],
-      "venue": "pcc",
-      "classic": true
-    },
-    {
-      "title": "Elf",
-      "year": 2003,
-      "director": "Jon Favreau",
-      "runtime": "97mins",
-      "country": "USA",
-      "certificate": "PG",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/13427159.jpg",
-      "film_url": "https://princecharlescinema.com/film/13427159/elf/",
-      "synopsis": "Buddy (Will Ferrell) was accidentally transported to the North Pole as a toddler and raised to adulthood among Santa's elves. Unable to shake the feeling that he doesn't fit in, the adult Buddy travels to New York, in full elf uniform, in search of his real father. As it happens, this is Walter Hobbs (James Caan), a cynical businessman. After a DNA test proves this, Walter reluctantly attempts to start a relationship with the childlike Buddy with increasingly chaotic results.",
-      "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "18:05",
-          "display_time": "6:05 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628131/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-20",
-          "time": "12:05",
-          "display_time": "12:05 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628166/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2026-12-23",
-          "time": "12:30",
-          "display_time": "12:30 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628197/",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "pcc",
-      "classic": true
-    },
-    {
-      "title": "Solve Along A Murder She Wrote",
-      "year": 1984,
-      "director": "Various",
-      "runtime": "120mins",
-      "country": "USA",
-      "certificate": "18",
-      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/11246659.jpg",
-      "film_url": "https://princecharlescinema.com/film/11246659/solve-along-a-murder-she-wrote/",
-      "synopsis": "Cult hit event Solve-Along-A-Murder-She-Wrote returns to the Prince Charles Cinema with an interactive screening of a classic Murder, She Wrote episode. Watch as Cabot Cove gets caught up in a murder mystery only JB Fletcher (or you!) can solve! Solve-Along-A-Murder-She-Wrote is a unique and hilarious night featuring games, prizes and audience participation, with special permission from NBC Universal Television. See the show Time Out rated one of 2021 and 2019’s 50 Great Nights Out in London that has played to sell-out audiences across the UK and Australia. Hosted by super-fan Tim Benzie, Solv",
-      "screenings": [
-        {
-          "venue": "pcc",
-          "date": "2026-12-17",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "pcc",
-          "date": "2027-01-28",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628874/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "pcc",
-          "date": "2027-03-04",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629303/",
-          "formats": [],
-          "sold_out": false
         }
       ],
       "venue": "pcc",
@@ -922,11 +825,11 @@
           "date": "2026-12-18",
           "time": "20:55",
           "display_time": "8:55 pm",
-          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628152/",
+          "booking_url": null,
           "formats": [
             "35mm"
           ],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "pcc",
@@ -1105,6 +1008,39 @@
             "35mm"
           ],
           "sold_out": true
+        }
+      ],
+      "venue": "pcc",
+      "classic": false
+    },
+    {
+      "title": "The Holdovers",
+      "year": 2023,
+      "director": "Alexander Payne",
+      "runtime": "134mins",
+      "country": "USA",
+      "certificate": "15",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/30454934.jpg",
+      "film_url": "https://princecharlescinema.com/film/30454934/the-holdovers/",
+      "synopsis": "From acclaimed director Alexander Payne, THE HOLDOVERS follows a curmudgeonly instructor (Paul Giamatti) at a prestigious American school who is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually he forms an unlikely bond with one of them -- a damaged, brainy troublemaker (newcomer Dominic Sessa) -- and with the school’s head cook, who has just lost a son in Vietnam (Da’Vine Joy Randolph).",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2026-12-22",
+          "time": "20:50",
+          "display_time": "8:50 pm",
+          "booking_url": null,
+          "formats": [],
+          "sold_out": true
+        },
+        {
+          "venue": "pcc",
+          "date": "2026-12-26",
+          "time": "14:20",
+          "display_time": "2:20 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628534/",
+          "formats": [],
+          "sold_out": false
         }
       ],
       "venue": "pcc",
@@ -4509,6 +4445,15 @@
           "formats": [
             "4K"
           ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-06",
+          "time": "12:00",
+          "display_time": "12:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629361/",
+          "formats": [],
           "sold_out": false
         }
       ],
@@ -9719,6 +9664,17 @@
           "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629221/",
           "formats": [],
           "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-07",
+          "time": "19:45",
+          "display_time": "7:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629359/",
+          "formats": [
+            "4K"
+          ],
+          "sold_out": false
         }
       ],
       "venue": "pcc",
@@ -10417,6 +10373,113 @@
       "classic": true
     },
     {
+      "title": "Punch-Drunk Love",
+      "year": 2002,
+      "director": "Paul Thomas Anderson",
+      "runtime": "95mins",
+      "country": "USA",
+      "certificate": "15",
+      "poster": "https://posters-uk.s3.eu-west-2.amazonaws.com/PRILON/4813686.jpg",
+      "film_url": "https://princecharlescinema.com/film/4813686/punchdrunk-love/",
+      "synopsis": "Although susceptible to violent outbursts, bathroom supply business owner Barry Egan (Adam Sandler) is a timid and shy man by disposition, leading a lonely, uneventful life -- partly due to the constant berating he suffers from his seven sisters. However, several events transpire that shake up Egan's mundane existence, one of which is falling in love with one sister's co-worker, Lena Leonard (Emily Watson). But the romance is threatened when Egan falls victim to an extortionist.",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2027-03-05",
+          "time": "14:00",
+          "display_time": "2:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629360/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        }
+      ],
+      "venue": "pcc",
+      "classic": true
+    },
+    {
+      "title": "Cameron Winter at Carnegie Hall",
+      "year": 2026,
+      "director": "Paul Thomas Anderson",
+      "runtime": "71mins",
+      "country": "USA",
+      "certificate": null,
+      "poster": "https://cdn.taposapp.com/poster/600x900/DErtp7AD1TX4FYQZozY_5owR1iGSBK6xVi0NBKxNcGI.jpg",
+      "film_url": "https://princecharlescinema.com/film/31617533/cameron-winter-at-carnegie-hall/",
+      "synopsis": "Cameron Winter, in December 2025, after a months-long sold-out tour with his band Geese, returned to New York to play a single show at Carnegie Hall. This is the movie.",
+      "screenings": [
+        {
+          "venue": "pcc",
+          "date": "2027-03-05",
+          "time": "18:45",
+          "display_time": "6:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629354/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-05",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629353/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-06",
+          "time": "14:00",
+          "display_time": "2:00 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629355/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-06",
+          "time": "18:50",
+          "display_time": "6:50 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629356/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-07",
+          "time": "15:45",
+          "display_time": "3:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629357/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "pcc",
+          "date": "2027-03-07",
+          "time": "17:45",
+          "display_time": "5:45 pm",
+          "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629358/",
+          "formats": [
+            "35mm"
+          ],
+          "sold_out": false
+        }
+      ],
+      "venue": "pcc",
+      "classic": false
+    },
+    {
       "title": "The Terminator",
       "year": 1984,
       "director": "James Cameron",
@@ -10479,15 +10542,6 @@
       "film_url": "https://thecastlecinema.com/programme/116511/behemoth/",
       "synopsis": null,
       "screenings": [
-        {
-          "venue": "castle",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://thecastlecinema.com/bookings/18620/",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "castle",
           "date": "2026-12-17",
@@ -10820,24 +10874,6 @@
       "screenings": [
         {
           "venue": "castle",
-          "date": "2026-12-16",
-          "time": "18:20",
-          "display_time": "6:20 pm",
-          "booking_url": "https://thecastlecinema.com/bookings/18619/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "castle",
-          "date": "2026-12-17",
-          "time": "10:40",
-          "display_time": "10:40 am",
-          "booking_url": "https://thecastlecinema.com/bookings/18621/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "castle",
           "date": "2026-12-17",
           "time": "15:00",
           "display_time": "3:00 pm",
@@ -11024,15 +11060,6 @@
       "screenings": [
         {
           "venue": "castle",
-          "date": "2026-12-16",
-          "time": "16:15",
-          "display_time": "4:15 pm",
-          "booking_url": "https://thecastlecinema.com/bookings/18618/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "castle",
           "date": "2026-12-17",
           "time": "18:40",
           "display_time": "6:40 pm",
@@ -11157,15 +11184,6 @@
         {
           "venue": "castle",
           "date": "2026-12-17",
-          "time": "11:00",
-          "display_time": "11:00 am",
-          "booking_url": "https://thecastlecinema.com/bookings/18622/",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "castle",
-          "date": "2026-12-17",
           "time": "17:30",
           "display_time": "5:30 pm",
           "booking_url": "https://thecastlecinema.com/bookings/18626/",
@@ -11232,33 +11250,6 @@
       "film_url": "https://www.genesiscinema.co.uk/event/105952",
       "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered. More Info",
       "screenings": [
-        {
-          "venue": "genesis",
-          "date": "2026-12-16",
-          "time": "18:15",
-          "display_time": "6:15 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14071",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-16",
-          "time": "19:30",
-          "display_time": "7:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=13524",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-16",
-          "time": "20:40",
-          "display_time": "8:40 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14530",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "genesis",
           "date": "2026-12-17",
@@ -11496,9 +11487,9 @@
         {
           "venue": "genesis",
           "date": "2026-12-20",
-          "time": "14:00",
-          "display_time": "2:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14374",
+          "time": "14:15",
+          "display_time": "2:15 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15232",
           "formats": [],
           "sold_out": false
         },
@@ -11572,7 +11563,7 @@
           "date": "2026-12-21",
           "time": "19:30",
           "display_time": "7:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14386",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15233",
           "formats": [],
           "sold_out": false
         },
@@ -11645,17 +11636,6 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-22",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15180",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-23",
           "time": "12:45",
           "display_time": "12:45 pm",
@@ -11719,17 +11699,6 @@
           "display_time": "7:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15183",
           "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "display_time": "8:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15182",
-          "formats": [
-            "Studio Screening"
-          ],
           "sold_out": false
         },
         {
@@ -12004,18 +11973,9 @@
         {
           "venue": "genesis",
           "date": "2027-01-01",
-          "time": "16:50",
-          "display_time": "4:50 pm",
+          "time": "17:15",
+          "display_time": "5:15 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15216",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-01",
-          "time": "20:15",
-          "display_time": "8:15 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15215",
           "formats": [],
           "sold_out": false
         },
@@ -12031,18 +11991,9 @@
         {
           "venue": "genesis",
           "date": "2027-01-02",
-          "time": "16:40",
-          "display_time": "4:40 pm",
+          "time": "17:20",
+          "display_time": "5:20 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15218",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-02",
-          "time": "20:00",
-          "display_time": "8:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15217",
           "formats": [],
           "sold_out": false
         },
@@ -12058,18 +12009,9 @@
         {
           "venue": "genesis",
           "date": "2027-01-03",
-          "time": "16:25",
-          "display_time": "4:25 pm",
+          "time": "17:00",
+          "display_time": "5:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15222",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-03",
-          "time": "19:45",
-          "display_time": "7:45 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15221",
           "formats": [],
           "sold_out": false
         },
@@ -12085,38 +12027,18 @@
         {
           "venue": "genesis",
           "date": "2027-01-04",
-          "time": "16:40",
-          "display_time": "4:40 pm",
+          "time": "17:10",
+          "display_time": "5:10 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15224",
           "formats": [],
           "sold_out": false
         },
         {
           "venue": "genesis",
-          "date": "2027-01-04",
-          "time": "20:00",
-          "display_time": "8:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15223",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2027-01-05",
-          "time": "17:10",
-          "display_time": "5:10 pm",
+          "time": "16:50",
+          "display_time": "4:50 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15226",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-05",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15227",
           "formats": [
             "Studio Screening"
           ],
@@ -12135,32 +12057,10 @@
         },
         {
           "venue": "genesis",
-          "date": "2027-01-06",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15228",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2027-01-07",
-          "time": "17:10",
-          "display_time": "5:10 pm",
+          "time": "16:40",
+          "display_time": "4:40 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15231",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-07",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15230",
           "formats": [
             "Studio Screening"
           ],
@@ -12183,15 +12083,6 @@
       "screenings": [
         {
           "venue": "genesis",
-          "date": "2026-12-16",
-          "time": "21:35",
-          "display_time": "9:35 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14942",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-17",
           "time": "18:00",
           "display_time": "6:00 pm",
@@ -12203,35 +12094,46 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-20",
-          "time": "21:00",
-          "display_time": "9:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14976",
-          "formats": [],
+          "date": "2026-12-21",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15234",
+          "formats": [
+            "Studio Screening"
+          ],
           "sold_out": false
-        }
-      ],
-      "venue": "genesis",
-      "classic": false
-    },
-    {
-      "title": "Bar Trash: Closing Night  ANNA AND THE APOCALYPSE (2018)",
-      "year": null,
-      "director": null,
-      "runtime": "165mins",
-      "country": null,
-      "certificate": "18",
-      "poster": "https://www.genesiscinema.co.uk/customFilmImages/116656_0.jpg",
-      "film_url": "https://www.genesiscinema.co.uk/event/116656",
-      "synopsis": "BAR TRASH concludes our 14th sensational season  TRASH PLANET 3: APOCALYPSE!  with a delightful zombie Christmas movie musical made in the UK, ANNA AND THE APOCALYPSE (2018)! A zombie apocalypse threatens the town of Little Haven  at Christmas!  forcing Anna and her classmates to fight, slash and sing their way to survival. With civilisation falling apart, they soon discover that the zombies arent their only enemy, and they must do everything they can to save the ones they love. ANNA AND THE APOCALYPSE is a brilliantly gory, tuneful and adventurous British zombie film that adds considerab",
-      "screenings": [
+        },
         {
           "venue": "genesis",
-          "date": "2026-12-16",
+          "date": "2026-12-22",
           "time": "20:30",
           "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14795",
-          "formats": [],
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15235",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-23",
+          "time": "20:10",
+          "display_time": "8:10 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15236",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-24",
+          "time": "17:20",
+          "display_time": "5:20 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15237",
+          "formats": [
+            "Studio Screening"
+          ],
           "sold_out": false
         }
       ],
@@ -12249,15 +12151,6 @@
       "film_url": "https://www.genesiscinema.co.uk/event/100429",
       "synopsis": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever. More Info",
       "screenings": [
-        {
-          "venue": "genesis",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14975",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "genesis",
           "date": "2026-12-17",
@@ -12319,8 +12212,8 @@
         {
           "venue": "genesis",
           "date": "2026-12-27",
-          "time": "12:40",
-          "display_time": "12:40 pm",
+          "time": "13:30",
+          "display_time": "1:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15026",
           "formats": [
             "Studio Screening"
@@ -12374,8 +12267,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-01",
-          "time": "14:10",
-          "display_time": "2:10 pm",
+          "time": "14:30",
+          "display_time": "2:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15075",
           "formats": [],
           "sold_out": false
@@ -12383,8 +12276,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-02",
-          "time": "14:00",
-          "display_time": "2:00 pm",
+          "time": "14:30",
+          "display_time": "2:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15093",
           "formats": [],
           "sold_out": false
@@ -12392,8 +12285,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-03",
-          "time": "13:45",
-          "display_time": "1:45 pm",
+          "time": "14:20",
+          "display_time": "2:20 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15101",
           "formats": [],
           "sold_out": false
@@ -12401,8 +12294,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-04",
-          "time": "14:00",
-          "display_time": "2:00 pm",
+          "time": "14:30",
+          "display_time": "2:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15118",
           "formats": [],
           "sold_out": false
@@ -12676,17 +12569,6 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-21",
-          "time": "20:50",
-          "display_time": "8:50 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14391",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-22",
           "time": "13:25",
           "display_time": "1:25 pm",
@@ -12797,17 +12679,6 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-24",
-          "time": "17:20",
-          "display_time": "5:20 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14954",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-26",
           "time": "15:35",
           "display_time": "3:35 pm",
@@ -12838,8 +12709,8 @@
         {
           "venue": "genesis",
           "date": "2026-12-27",
-          "time": "14:00",
-          "display_time": "2:00 pm",
+          "time": "13:50",
+          "display_time": "1:50 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14998",
           "formats": [
             "Studio Screening"
@@ -13117,17 +12988,6 @@
         {
           "venue": "genesis",
           "date": "2027-01-06",
-          "time": "16:10",
-          "display_time": "4:10 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15159",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-06",
           "time": "20:40",
           "display_time": "8:40 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15151",
@@ -13247,8 +13107,8 @@
         {
           "venue": "genesis",
           "date": "2026-12-23",
-          "time": "20:15",
-          "display_time": "8:15 pm",
+          "time": "19:55",
+          "display_time": "7:55 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14966",
           "formats": [
             "Studio Screening"
@@ -13272,28 +13132,6 @@
           "time": "19:00",
           "display_time": "7:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14987",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-27",
-          "time": "15:20",
-          "display_time": "3:20 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15027",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-27",
-          "time": "19:00",
-          "display_time": "7:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14999",
           "formats": [
             "Studio Screening"
           ],
@@ -13357,17 +13195,6 @@
         {
           "venue": "genesis",
           "date": "2027-01-01",
-          "time": "17:00",
-          "display_time": "5:00 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15080",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-01",
           "time": "20:00",
           "display_time": "8:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15079",
@@ -13379,8 +13206,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-02",
-          "time": "19:30",
-          "display_time": "7:30 pm",
+          "time": "19:40",
+          "display_time": "7:40 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15094",
           "formats": [
             "Studio Screening"
@@ -13390,8 +13217,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-03",
-          "time": "19:15",
-          "display_time": "7:15 pm",
+          "time": "19:30",
+          "display_time": "7:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15106",
           "formats": [
             "Studio Screening"
@@ -13412,8 +13239,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-05",
-          "time": "19:30",
-          "display_time": "7:30 pm",
+          "time": "20:10",
+          "display_time": "8:10 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15138",
           "formats": [
             "Studio Screening"
@@ -13423,8 +13250,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-06",
-          "time": "19:30",
-          "display_time": "7:30 pm",
+          "time": "20:10",
+          "display_time": "8:10 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15154",
           "formats": [
             "Studio Screening"
@@ -13434,19 +13261,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-07",
-          "time": "15:50",
-          "display_time": "3:50 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15172",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-07",
-          "time": "19:30",
-          "display_time": "7:30 pm",
+          "time": "20:00",
+          "display_time": "8:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15168",
           "formats": [
             "Studio Screening"
@@ -13482,6 +13298,210 @@
       "classic": false
     },
     {
+      "title": "Coward",
+      "year": null,
+      "director": null,
+      "runtime": "127mins",
+      "country": null,
+      "certificate": "15",
+      "poster": "https://www.genesiscinema.co.uk/customFilmImages/123615_0.jpg",
+      "film_url": "https://www.genesiscinema.co.uk/event/123615",
+      "synopsis": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. More Info",
+      "screenings": [
+        {
+          "venue": "genesis",
+          "date": "2026-12-26",
+          "time": "17:30",
+          "display_time": "5:30 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15251",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-27",
+          "time": "17:15",
+          "display_time": "5:15 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15252",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-28",
+          "time": "20:25",
+          "display_time": "8:25 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15253",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-29",
+          "time": "20:20",
+          "display_time": "8:20 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15254",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-30",
+          "time": "20:25",
+          "display_time": "8:25 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15255",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2026-12-31",
+          "time": "17:50",
+          "display_time": "5:50 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15256",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-01",
+          "time": "17:45",
+          "display_time": "5:45 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15239",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-01",
+          "time": "20:35",
+          "display_time": "8:35 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15238",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-02",
+          "time": "16:45",
+          "display_time": "4:45 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15241",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-02",
+          "time": "20:40",
+          "display_time": "8:40 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15240",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-03",
+          "time": "16:35",
+          "display_time": "4:35 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15243",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-03",
+          "time": "20:20",
+          "display_time": "8:20 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15242",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-04",
+          "time": "20:30",
+          "display_time": "8:30 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15244",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15246",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "display_time": "9:00 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15245",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-06",
+          "time": "17:50",
+          "display_time": "5:50 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15248",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-06",
+          "time": "20:50",
+          "display_time": "8:50 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15247",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-07",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15250",
+          "formats": [
+            "Studio Screening"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "genesis",
+          "date": "2027-01-07",
+          "time": "20:55",
+          "display_time": "8:55 pm",
+          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15249",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "genesis",
+      "classic": false
+    },
+    {
       "title": "Jumanji: Open World",
       "year": null,
       "director": null,
@@ -13498,15 +13518,6 @@
           "time": "14:15",
           "display_time": "2:15 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14982",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-26",
-          "time": "17:30",
-          "display_time": "5:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=14983",
           "formats": [],
           "sold_out": false
         },
@@ -13559,15 +13570,6 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-28",
-          "time": "20:25",
-          "display_time": "8:25 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15022",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-29",
           "time": "14:15",
           "display_time": "2:15 pm",
@@ -13581,15 +13583,6 @@
           "time": "17:10",
           "display_time": "5:10 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15035",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15042",
           "formats": [],
           "sold_out": false
         },
@@ -13624,28 +13617,10 @@
         },
         {
           "venue": "genesis",
-          "date": "2026-12-30",
-          "time": "20:25",
-          "display_time": "8:25 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15051",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
           "date": "2026-12-31",
           "time": "14:50",
           "display_time": "2:50 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15060",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2026-12-31",
-          "time": "17:55",
-          "display_time": "5:55 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15062",
           "formats": [],
           "sold_out": false
         },
@@ -13741,8 +13716,8 @@
         {
           "venue": "genesis",
           "date": "2026-12-27",
-          "time": "17:25",
-          "display_time": "5:25 pm",
+          "time": "16:50",
+          "display_time": "4:50 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15000",
           "formats": [
             "Studio Screening"
@@ -13783,12 +13758,10 @@
         {
           "venue": "genesis",
           "date": "2026-12-29",
-          "time": "20:15",
-          "display_time": "8:15 pm",
+          "time": "20:30",
+          "display_time": "8:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15033",
-          "formats": [
-            "Studio Screening"
-          ],
+          "formats": [],
           "sold_out": false
         },
         {
@@ -13863,9 +13836,7 @@
           "time": "20:40",
           "display_time": "8:40 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15089",
-          "formats": [
-            "Studio Screening"
-          ],
+          "formats": [],
           "sold_out": false
         },
         {
@@ -13933,17 +13904,19 @@
         {
           "venue": "genesis",
           "date": "2027-01-05",
-          "time": "21:00",
-          "display_time": "9:00 pm",
+          "time": "20:55",
+          "display_time": "8:55 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15141",
-          "formats": [],
+          "formats": [
+            "Studio Screening"
+          ],
           "sold_out": false
         },
         {
           "venue": "genesis",
           "date": "2027-01-06",
-          "time": "15:20",
-          "display_time": "3:20 pm",
+          "time": "15:15",
+          "display_time": "3:15 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15153",
           "formats": [],
           "sold_out": false
@@ -13951,10 +13924,12 @@
         {
           "venue": "genesis",
           "date": "2027-01-06",
-          "time": "18:00",
-          "display_time": "6:00 pm",
+          "time": "17:30",
+          "display_time": "5:30 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15158",
-          "formats": [],
+          "formats": [
+            "Studio Screening"
+          ],
           "sold_out": false
         },
         {
@@ -14001,7 +13976,9 @@
           "time": "20:50",
           "display_time": "8:50 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15164",
-          "formats": [],
+          "formats": [
+            "Studio Screening"
+          ],
           "sold_out": false
         }
       ],
@@ -14022,8 +13999,8 @@
         {
           "venue": "genesis",
           "date": "2027-01-01",
-          "time": "14:15",
-          "display_time": "2:15 pm",
+          "time": "15:00",
+          "display_time": "3:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15073",
           "formats": [
             "Studio Screening"
@@ -14062,17 +14039,6 @@
         {
           "venue": "genesis",
           "date": "2027-01-02",
-          "time": "16:45",
-          "display_time": "4:45 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15083",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-02",
           "time": "18:00",
           "display_time": "6:00 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15081",
@@ -14094,17 +14060,6 @@
           "time": "13:45",
           "display_time": "1:45 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15105",
-          "formats": [
-            "Studio Screening"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-03",
-          "time": "16:30",
-          "display_time": "4:30 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15107",
           "formats": [
             "Studio Screening"
           ],
@@ -14175,17 +14130,6 @@
           "display_time": "3:25 pm",
           "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15143",
           "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "genesis",
-          "date": "2027-01-05",
-          "time": "16:40",
-          "display_time": "4:40 pm",
-          "booking_url": "https://genesis.admit-one.co.uk/seats/?perfCode=15146",
-          "formats": [
-            "Studio Screening"
-          ],
           "sold_out": false
         },
         {
@@ -14442,195 +14386,6 @@
       "classic": false
     },
     {
-      "title": "I See Buildings Fall Like Lightning",
-      "year": null,
-      "director": null,
-      "runtime": "110mins",
-      "country": null,
-      "certificate": null,
-      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/I%20See%20Buildings%20Fall%20Like%20Lightning.jpeg?h=28baf133&itok=9rWugeIF",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/i-see-buildings-fall-like-lightning",
-      "synopsis": "Five childhood friends from Birmingham find their bonds tested as adulthood brings fractured relationships, unfulfilled dreams and long-buried secrets.",
-      "screenings": [
-        {
-          "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "17:45",
-          "display_time": "5:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3885401",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-17",
-          "time": "17:45",
-          "display_time": "5:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3885601",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-18",
-          "time": "14:00",
-          "display_time": "2:00 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892401",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3891801",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-19",
-          "time": "17:30",
-          "display_time": "5:30 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892002",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-19",
-          "time": "21:05",
-          "display_time": "9:05 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892001",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-20",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892201",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-22",
-          "time": "17:30",
-          "display_time": "5:30 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892601",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "barbican",
-      "classic": false
-    },
-    {
-      "title": "Behemoth!",
-      "year": null,
-      "director": null,
-      "runtime": "7mins",
-      "country": null,
-      "certificate": null,
-      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/BHMTH_SG_18137_V1.jpg?itok=xoQnUlul",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/behemoth",
-      "synopsis": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
-      "screenings": [
-        {
-          "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "17:45",
-          "display_time": "5:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3884601",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-17",
-          "time": "20:40",
-          "display_time": "8:40 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3884801",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-18",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892204",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-19",
-          "time": "14:45",
-          "display_time": "2:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3895202",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-20",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3895201",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-22",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892402",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "barbican",
-      "classic": false
-    },
-    {
-      "title": "Jean-Michel Basquiat",
-      "year": null,
-      "director": null,
-      "runtime": "95mins",
-      "country": null,
-      "certificate": null,
-      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-10/AAAAQf229YpANAny-Yfkx6CxJyA5CT4-Bo1O-WeYM8ifwwIX06rK2h9g_iXHN02HLptZhUd8eKWjvJU7Efbm8msWc0qw6N--WP4uPt7Cn_Abw3BnFrbUzM3_B7tgeT2PbyYUaAsjlrAuaH5QD4ZFaXLuxbjU.jpg?h=9e8b60f4&itok=elwnoT8h",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/jean-michel-basquiat",
-      "synopsis": "A new, intimate look at iconic 20th century artist Jean-Michel Basquiat from the perspective of those who knew him best.",
-      "screenings": [
-        {
-          "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3886002",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3886003",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "barbican",
-      "classic": false
-    },
-    {
       "title": "You Can See Everything",
       "year": null,
       "director": null,
@@ -14641,15 +14396,6 @@
       "film_url": "https://www.barbican.org.uk/whats-on/2026/event/you-can-see-everything",
       "synopsis": "34 days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
       "screenings": [
-        {
-          "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "20:05",
-          "display_time": "8:05 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3880004",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "barbican",
           "date": "2026-12-17",
@@ -14766,15 +14512,6 @@
       "screenings": [
         {
           "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "20:10",
-          "display_time": "8:10 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3881231",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
           "date": "2026-12-17",
           "time": "14:45",
           "display_time": "2:45 pm",
@@ -14880,15 +14617,6 @@
       "screenings": [
         {
           "venue": "barbican",
-          "date": "2026-12-16",
-          "time": "20:25",
-          "display_time": "8:25 pm",
-          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3884802",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "barbican",
           "date": "2026-12-17",
           "time": "17:45",
           "display_time": "5:45 pm",
@@ -14910,6 +14638,168 @@
       "classic": false
     },
     {
+      "title": "I See Buildings Fall Like Lightning",
+      "year": null,
+      "director": null,
+      "runtime": "110mins",
+      "country": null,
+      "certificate": null,
+      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/I%20See%20Buildings%20Fall%20Like%20Lightning.jpeg?h=28baf133&itok=9rWugeIF",
+      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/i-see-buildings-fall-like-lightning",
+      "synopsis": "Five childhood friends from Birmingham find their bonds tested as adulthood brings fractured relationships, unfulfilled dreams and long-buried secrets.",
+      "screenings": [
+        {
+          "venue": "barbican",
+          "date": "2026-12-17",
+          "time": "17:45",
+          "display_time": "5:45 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3885601",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-18",
+          "time": "14:00",
+          "display_time": "2:00 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892401",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3891801",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-19",
+          "time": "17:30",
+          "display_time": "5:30 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892002",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-19",
+          "time": "21:05",
+          "display_time": "9:05 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892001",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-20",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892201",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-22",
+          "time": "17:30",
+          "display_time": "5:30 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892601",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "barbican",
+      "classic": false
+    },
+    {
+      "title": "Jean-Michel Basquiat",
+      "year": null,
+      "director": null,
+      "runtime": "95mins",
+      "country": null,
+      "certificate": null,
+      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-10/AAAAQf229YpANAny-Yfkx6CxJyA5CT4-Bo1O-WeYM8ifwwIX06rK2h9g_iXHN02HLptZhUd8eKWjvJU7Efbm8msWc0qw6N--WP4uPt7Cn_Abw3BnFrbUzM3_B7tgeT2PbyYUaAsjlrAuaH5QD4ZFaXLuxbjU.jpg?h=9e8b60f4&itok=elwnoT8h",
+      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/jean-michel-basquiat",
+      "synopsis": "A new, intimate look at iconic 20th century artist Jean-Michel Basquiat from the perspective of those who knew him best.",
+      "screenings": [
+        {
+          "venue": "barbican",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3886003",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "barbican",
+      "classic": false
+    },
+    {
+      "title": "Behemoth!",
+      "year": null,
+      "director": null,
+      "runtime": "7mins",
+      "country": null,
+      "certificate": null,
+      "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/BHMTH_SG_18137_V1.jpg?itok=xoQnUlul",
+      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/behemoth",
+      "synopsis": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
+      "screenings": [
+        {
+          "venue": "barbican",
+          "date": "2026-12-17",
+          "time": "20:40",
+          "display_time": "8:40 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3884801",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-18",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892204",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-19",
+          "time": "14:45",
+          "display_time": "2:45 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3895202",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-20",
+          "time": "18:00",
+          "display_time": "6:00 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3895201",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "barbican",
+          "date": "2026-12-22",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://tickets.barbican.org.uk/choose-seats/3892402",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "barbican",
+      "classic": false
+    },
+    {
       "title": "Dune: Part Three",
       "year": null,
       "director": null,
@@ -14917,7 +14807,7 @@
       "country": null,
       "certificate": null,
       "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/rev-1-DUN3-T3-0001r_High_Res_JPEG.jpeg?itok=hIEpCcP8",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
+      "film_url": "https://www.barbican.org.uk/index%2ephp/whats-on/2026/event/dune-part-three",
       "synopsis": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timothée Chalamet faces up against the universe.",
       "screenings": [
         {
@@ -15172,7 +15062,7 @@
       "country": null,
       "certificate": null,
       "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/rev-1-DUN3-T3-0001r_High_Res_JPEG.jpeg?itok=hIEpCcP8",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/members-screening-dune-part-three",
+      "film_url": "https://www.barbican.org.uk/index%2ephp/whats-on/2026/event/members-screening-dune-part-three",
       "synopsis": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timothée Chalamet faces up against the universe.",
       "screenings": [
         {
@@ -15205,7 +15095,7 @@
       "country": null,
       "certificate": null,
       "poster": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-07/nostalgia-03.jpg?itok=KBa-XHcl",
-      "film_url": "https://www.barbican.org.uk/whats-on/2026/event/senior-community-cinema-nostalghia",
+      "film_url": "https://www.barbican.org.uk/index%2ephp/whats-on/2026/event/senior-community-cinema-nostalghia",
       "synopsis": "Andrei Tarkovsky ’s unforgettably haunting film, his first to be made outside Russia, follows Gorchakov, a Russian poet researching in Italy.",
       "screenings": [
         {
@@ -15268,32 +15158,6 @@
       ],
       "venue": "barbican",
       "classic": false
-    },
-    {
-      "title": "The Insect Woman",
-      "year": 1963,
-      "director": "Shōhei Imamura",
-      "runtime": "123mins",
-      "country": "Japan",
-      "certificate": null,
-      "poster": "https://www.ica.art/media/13822.jpg",
-      "film_url": "https://www.ica.art/films/imamura-the-insect-woman",
-      "synopsis": "From the muddy fields and barns of rural Japan in 1918 to the cramped factories and brothels of 1950s Tokyo, Imamura surveys vast swathes of Japanese working life as he sweeps through the underbelly of the twentieth century. At the centre of this century of perpetual change and social upheaval sits the quintessential Imamura protagonist, Tomé, a woman with an irrepressible will to survive whose life seems to be eternally defined by privation, lust and tragedy. If Pigs and Battleships was the first of Imamura’s films that was truly his own, then The Insect Woman represented a further evolution ",
-      "screenings": [
-        {
-          "venue": "ica",
-          "date": "2026-12-16",
-          "time": "20:30",
-          "display_time": "08:30 pm",
-          "booking_url": "https://www.ica.art/book/766401",
-          "formats": [
-            "Cinema 1"
-          ],
-          "sold_out": false
-        }
-      ],
-      "venue": "ica",
-      "classic": true
     },
     {
       "title": "The Pornographers",
@@ -15360,17 +15224,6 @@
       "screenings": [
         {
           "venue": "ica",
-          "date": "2026-12-16",
-          "time": "20:40",
-          "display_time": "08:40 pm",
-          "booking_url": "https://www.ica.art/book/791601",
-          "formats": [
-            "Cinema 2"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "ica",
           "date": "2026-12-17",
           "time": "16:30",
           "display_time": "04:30 pm",
@@ -15405,32 +15258,6 @@
       ],
       "venue": "ica",
       "classic": false
-    },
-    {
-      "title": "UK PREMIERE Neige",
-      "year": 1981,
-      "director": "Juliet Berto & Jean-Henri Roger",
-      "runtime": "90mins",
-      "country": "France",
-      "certificate": null,
-      "poster": "https://www.ica.art/media/14259.jpg",
-      "film_url": "https://www.ica.art/films/stevenin-neige",
-      "synopsis": "The feature directorial debut of New Wave icon Juliet Berto (collaborating with partner Jean-Henri Roger), Neige shows a side of Paris too-rarely seen in canonical French cinema. Predominantly set in and around the neighbourhood of Pigalle, the film presents a social tapestry of proletarian life. Populated by immigrants, sex workers, and others living at society’s margins, Neige loosely follows a bartender (Berto) and West Indian pastor (Robert Liensol) as they try to aid community members trying to get through another day against the threats of precarity, police violence, and heroin withdrawa",
-      "screenings": [
-        {
-          "venue": "ica",
-          "date": "2026-12-16",
-          "time": "18:30",
-          "display_time": "06:30 pm",
-          "booking_url": "https://www.ica.art/book/804401",
-          "formats": [
-            "Cinema 1"
-          ],
-          "sold_out": false
-        }
-      ],
-      "venue": "ica",
-      "classic": true
     },
     {
       "title": "Magellan",
@@ -15502,17 +15329,6 @@
       "film_url": "https://www.ica.art/films/off-circuit-everything-else-is-noise",
       "synopsis": "A comedy of manners unfurls in a cellist’s apartment in Mexico City. For an interview with a local television channel, musician Rosa (Rosa Estela Juárez Vargas) asks to use the seemingly tranquil flat of her friend Teresa (Teresita Sanchez). When the bumbling journalist Lázaro (Lázaro G. Rodríguez) and his cameraman Paco (Francisco Barreiro) arrive, the production is soon waylaid by a series of comically banal yet unexpectedly frustrating circumstances. In Pereda’s wry, minimalist chamber comedy, shifting power dynamics within the ensemble are gently exposed, illuminating the tensions that run",
       "screenings": [
-        {
-          "venue": "ica",
-          "date": "2026-12-17",
-          "time": "12:30",
-          "display_time": "12:30 pm",
-          "booking_url": "https://www.ica.art/book/791201",
-          "formats": [
-            "Cinema 2"
-          ],
-          "sold_out": false
-        },
         {
           "venue": "ica",
           "date": "2026-12-20",
@@ -15609,17 +15425,6 @@
       "film_url": "https://www.ica.art/films/you-can-see-everything",
       "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a sceptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything",
       "screenings": [
-        {
-          "venue": "ica",
-          "date": "2026-12-16",
-          "time": "17:30",
-          "display_time": "05:30 pm",
-          "booking_url": "https://www.ica.art/book/806402",
-          "formats": [
-            "Cinema 2"
-          ],
-          "sold_out": false
-        },
         {
           "venue": "ica",
           "date": "2026-12-17",
@@ -16937,190 +16742,6 @@
       "classic": false
     },
     {
-      "title": "La Bola Negra",
-      "year": null,
-      "director": "Javier Calvo, Javier Ambrossi",
-      "runtime": "159mins",
-      "country": "Spain/France",
-      "certificate": "15",
-      "poster": "https://images.savoysystems.co.uk/PXL/803004.jpg",
-      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=803019",
-      "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "screenings": [
-        {
-          "venue": "phoenix",
-          "date": "2026-12-16",
-          "time": "16:15",
-          "display_time": "4:15 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908128.TcsSection_720",
-          "formats": [
-            "SUB"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-20",
-          "time": "19:00",
-          "display_time": "7:00 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924067.TcsSection_720",
-          "formats": [
-            "SUB"
-          ],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-24",
-          "time": "15:45",
-          "display_time": "3:45 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924095.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-29",
-          "time": "16:30",
-          "display_time": "4:30 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924120.TcsSection_543",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "phoenix",
-      "classic": false
-    },
-    {
-      "title": "I See Buildings Fall Like Lightning",
-      "year": 2026,
-      "director": "Clio Barnard",
-      "runtime": "109mins",
-      "country": "UK",
-      "certificate": "15",
-      "poster": "https://images.savoysystems.co.uk/PXL/907938.jpg",
-      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=907939",
-      "synopsis": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
-      "screenings": [
-        {
-          "venue": "phoenix",
-          "date": "2026-12-16",
-          "time": "17:15",
-          "display_time": "5:15 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908013.TcsSection_543",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-17",
-          "time": "20:00",
-          "display_time": "8:00 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908024.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-18",
-          "time": "17:15",
-          "display_time": "5:15 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924059.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-19",
-          "time": "10:45",
-          "display_time": "10:45 am",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924125.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-21",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924085.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-22",
-          "time": "20:30",
-          "display_time": "8:30 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924089.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "phoenix",
-      "classic": false
-    },
-    {
-      "title": "You Can See Everything",
-      "year": 2026,
-      "director": "Nathan Fielder, Lance Oppenheim",
-      "runtime": "174mins",
-      "country": "USA",
-      "certificate": "15",
-      "poster": "https://images.savoysystems.co.uk/PXL/790150.jpg",
-      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=790151",
-      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "screenings": [
-        {
-          "venue": "phoenix",
-          "date": "2026-12-16",
-          "time": "19:30",
-          "display_time": "7:30 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908015.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-17",
-          "time": "19:15",
-          "display_time": "7:15 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908018.TcsSection_543",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-19",
-          "time": "19:45",
-          "display_time": "7:45 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924061.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-23",
-          "time": "19:30",
-          "display_time": "7:30 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924099.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "phoenix",
-          "date": "2026-12-24",
-          "time": "12:00",
-          "display_time": "12:00 pm",
-          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924097.TcsSection_720",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "phoenix",
-      "classic": false
-    },
-    {
       "title": "Fatherland",
       "year": 2026,
       "director": "Paweł Pawlikowski",
@@ -17194,6 +16815,117 @@
           "time": "17:15",
           "display_time": "5:15 pm",
           "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908022.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "phoenix",
+      "classic": false
+    },
+    {
+      "title": "You Can See Everything",
+      "year": 2026,
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "runtime": "174mins",
+      "country": "USA",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/PXL/790150.jpg",
+      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=790151",
+      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "screenings": [
+        {
+          "venue": "phoenix",
+          "date": "2026-12-17",
+          "time": "19:15",
+          "display_time": "7:15 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908018.TcsSection_543",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-19",
+          "time": "19:45",
+          "display_time": "7:45 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924061.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-23",
+          "time": "19:30",
+          "display_time": "7:30 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924099.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-24",
+          "time": "12:00",
+          "display_time": "12:00 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924097.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "phoenix",
+      "classic": false
+    },
+    {
+      "title": "I See Buildings Fall Like Lightning",
+      "year": 2026,
+      "director": "Clio Barnard",
+      "runtime": "109mins",
+      "country": "UK",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/PXL/907938.jpg",
+      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=907939",
+      "synopsis": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
+      "screenings": [
+        {
+          "venue": "phoenix",
+          "date": "2026-12-17",
+          "time": "20:00",
+          "display_time": "8:00 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_908024.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-18",
+          "time": "17:15",
+          "display_time": "5:15 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924059.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-19",
+          "time": "10:45",
+          "display_time": "10:45 am",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924125.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-21",
+          "time": "20:30",
+          "display_time": "8:30 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924085.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-22",
+          "time": "20:30",
+          "display_time": "8:30 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924089.TcsSection_720",
           "formats": [],
           "sold_out": false
         }
@@ -17732,6 +17464,50 @@
           "time": "14:15",
           "display_time": "2:15 pm",
           "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_925737.TcsSection_543",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "phoenix",
+      "classic": false
+    },
+    {
+      "title": "La Bola Negra",
+      "year": null,
+      "director": "Javier Calvo, Javier Ambrossi",
+      "runtime": "159mins",
+      "country": "Spain/France",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/PXL/803004.jpg",
+      "film_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/WhatsOn?f=803019",
+      "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "screenings": [
+        {
+          "venue": "phoenix",
+          "date": "2026-12-20",
+          "time": "19:00",
+          "display_time": "7:00 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924067.TcsSection_720",
+          "formats": [
+            "SUB"
+          ],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-24",
+          "time": "15:45",
+          "display_time": "3:45 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924095.TcsSection_720",
+          "formats": [],
+          "sold_out": false
+        },
+        {
+          "venue": "phoenix",
+          "date": "2026-12-29",
+          "time": "16:30",
+          "display_time": "4:30 pm",
+          "booking_url": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_924120.TcsSection_543",
           "formats": [],
           "sold_out": false
         }
@@ -18316,15 +18092,6 @@
       "screenings": [
         {
           "venue": "rio",
-          "date": "2026-12-16",
-          "time": "18:20",
-          "display_time": "6:20 pm",
-          "booking_url": null,
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "rio",
           "date": "2026-12-17",
           "time": "18:20",
           "display_time": "6:20 pm",
@@ -18430,52 +18197,10 @@
       "screenings": [
         {
           "venue": "rio",
-          "date": "2026-12-16",
-          "time": "19:00",
-          "display_time": "7:00 pm",
-          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377847.TcsSection_936",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "rio",
           "date": "2026-12-17",
           "time": "19:00",
           "display_time": "7:00 pm",
           "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377848.TcsSection_936",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "rio",
-      "classic": false
-    },
-    {
-      "title": "BEHEMOTH!",
-      "year": 2026,
-      "director": "Tony Gilroy",
-      "runtime": "127mins",
-      "country": "US",
-      "certificate": "15",
-      "poster": "https://images.savoysystems.co.uk/RIL/3376942.jpg",
-      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3376943",
-      "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "screenings": [
-        {
-          "venue": "rio",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377822.TcsSection_1299",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "rio",
-          "date": "2026-12-17",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377823.TcsSection_1299",
           "formats": [],
           "sold_out": false
         }
@@ -18506,6 +18231,30 @@
       ],
       "venue": "rio",
       "classic": true
+    },
+    {
+      "title": "BEHEMOTH!",
+      "year": 2026,
+      "director": "Tony Gilroy",
+      "runtime": "127mins",
+      "country": "US",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/RIL/3376942.jpg",
+      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3376943",
+      "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "screenings": [
+        {
+          "venue": "rio",
+          "date": "2026-12-17",
+          "time": "20:45",
+          "display_time": "8:45 pm",
+          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377823.TcsSection_1299",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "rio",
+      "classic": false
     },
     {
       "title": "HEXED",
@@ -19580,6 +19329,54 @@
       "classic": false
     },
     {
+      "title": "Saturday Monring Picture Club: WOLFWALKERS",
+      "year": 2020,
+      "director": "Tomm Moore, Ross Stewart",
+      "runtime": "103mins",
+      "country": "Ireland",
+      "certificate": "PG",
+      "poster": "https://images.savoysystems.co.uk/RIL/1448798.jpg",
+      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=1448802",
+      "synopsis": "Join us for arts and crafts in the lobby from 10.15am, followed by the film screening at 11am. The Rio’s beloved and historic Saturday Morning Picture Club ventures into the woods with WOLFWALKERS, an exciting and beautiful animated adventure from Cartoon Saloon, the award-winning creators of SONG ...",
+      "screenings": [
+        {
+          "venue": "rio",
+          "date": "2027-01-16",
+          "time": "10:15",
+          "display_time": "10:15 am",
+          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3504926.TcsSection_936",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "rio",
+      "classic": false
+    },
+    {
+      "title": "Classic Matinee: O BROTHER, WHERE ART THOU?",
+      "year": 2000,
+      "director": "The Coen Brothers",
+      "runtime": "107mins",
+      "country": "US",
+      "certificate": "12A",
+      "poster": "https://images.savoysystems.co.uk/RIL/2924983.jpg",
+      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2924990",
+      "synopsis": "For our first Classic Matinee of the new year, we’re setting off on an adventure with the Coen brothers’ O BROTHER, WHERE ART THOU?, a wildly entertaining Depression-era odyssey of freedom, fortune and finding your way home. In 1930s Mississippi, silver-tongued Ulysses Everett McGill escapes a cha...",
+      "screenings": [
+        {
+          "venue": "rio",
+          "date": "2027-01-18",
+          "time": "14:30",
+          "display_time": "2:30 pm",
+          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3505060.TcsSection_936",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "rio",
+      "classic": true
+    },
+    {
       "title": "THE DEBUT",
       "year": 2026,
       "director": "Jesse Eisenberg",
@@ -19949,6 +19746,30 @@
       "classic": false
     },
     {
+      "title": "Classic Matinee: HAROLD AND MAUDE",
+      "year": 1971,
+      "director": "Hal Ashby",
+      "runtime": "91mins",
+      "country": "US",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/RIL/3505022.jpg",
+      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3505023",
+      "synopsis": "For February’s Classic Matinee, we’re making room for a rather unconventional romance. Hal Ashby’s HAROLD AND MAUDE is a darkly funny, wonderfully life-affirming classic about two outsiders with very different ideas of how to spend their time. Wealthy young Harold is fascinated by death, much to th...",
+      "screenings": [
+        {
+          "venue": "rio",
+          "date": "2027-02-15",
+          "time": "14:30",
+          "display_time": "2:30 pm",
+          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3505050.TcsSection_936",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "rio",
+      "classic": true
+    },
+    {
       "title": "Woubi Cheri + Sando to Samantha (International Transgender Film Festival 30th Anniversary)",
       "year": 1998,
       "director": "Jack Lewis, Thulania Phungula / Philip Brooks and Laurent Bochut",
@@ -19989,6 +19810,30 @@
           "time": "10:15",
           "display_time": "10:15 am",
           "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3475677.TcsSection_936",
+          "formats": [],
+          "sold_out": false
+        }
+      ],
+      "venue": "rio",
+      "classic": true
+    },
+    {
+      "title": "Classic Matinee: BHAJI ON THE BEACH",
+      "year": 1993,
+      "director": "Gurinder Chadha",
+      "runtime": "101mins",
+      "country": "UK",
+      "certificate": "15",
+      "poster": "https://images.savoysystems.co.uk/RIL/3505025.jpg",
+      "film_url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3505036",
+      "synopsis": "For March’s Classic Matinee, we’re taking a trip to Blackpool with BHAJI ON THE BEACH, Gurinder Chadha’s funny, frank and affectionate debut. A day beside the seaside sounds like just the thing, though getting away from everyday life proves rather more complicated than getting on the coach. A group...",
+      "screenings": [
+        {
+          "venue": "rio",
+          "date": "2027-03-15",
+          "time": "14:30",
+          "display_time": "2:30 pm",
+          "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3505052.TcsSection_936",
           "formats": [],
           "sold_out": false
         }
@@ -20211,30 +20056,6 @@
           "time": "12:05",
           "display_time": "12:05 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=0828F94D-B34C-4266-A4BF-3880885E6150",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "bfi",
-      "classic": false
-    },
-    {
-      "title": "Snowpiercer",
-      "year": 2013,
-      "director": "Bong Joon Ho",
-      "runtime": "126mins",
-      "country": null,
-      "certificate": "15",
-      "poster": "https://image.tmdb.org/t/p/w500/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg",
-      "film_url": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=81794619-BCA9-42CE-975D-1CC4128A6453",
-      "synopsis": null,
-      "screenings": [
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "18:05",
-          "display_time": "6:05 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=2DCABB08-8BA3-4368-8CC0-9A4A8D421A5C",
           "formats": [],
           "sold_out": false
         }
@@ -20761,7 +20582,7 @@
           "display_time": "2:40 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=6490FFCA-20E5-445A-A346-2C4F18E605AA",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -20865,30 +20686,6 @@
       ],
       "venue": "bfi",
       "classic": true
-    },
-    {
-      "title": "The Odyssey",
-      "year": 2026,
-      "director": "Director-writer-producer",
-      "runtime": "173mins",
-      "country": null,
-      "certificate": "15",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "film_url": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B10517C3-788C-4C9F-8F08-A91D7153761F",
-      "synopsis": null,
-      "screenings": [
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "display_time": "6:00 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=5CCE98CA-33C7-40C5-96A8-218B636A6373",
-          "formats": [],
-          "sold_out": true
-        }
-      ],
-      "venue": "bfi",
-      "classic": false
     },
     {
       "title": "Rose of Nevada",
@@ -21058,7 +20855,7 @@
           "display_time": "12:15 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=6DEC4252-D7FB-43F7-88AC-077354EBB4B0",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -21100,7 +20897,7 @@
           "display_time": "8:45 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=ABCAD166-1FCD-4EA7-951F-93670D346EE4",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -21422,15 +21219,6 @@
       "screenings": [
         {
           "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "14:40",
-          "display_time": "2:40 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=259D831F-453A-427D-AC71-C0766C5DC999",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "bfi",
           "date": "2026-12-17",
           "time": "17:55",
           "display_time": "5:55 pm",
@@ -21445,7 +21233,7 @@
           "display_time": "6:05 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=FA493448-C7D5-4B07-85F5-41E4CB8DC690",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -22352,24 +22140,6 @@
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=8D76C7A9-AD1E-4C66-9A46-F8698F25D833",
           "formats": [],
           "sold_out": false
-        },
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "12:15",
-          "display_time": "12:15 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=D099C932-7A64-498D-B6D8-AA72D717171E",
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "18:20",
-          "display_time": "6:20 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=0EED5783-E74B-4B25-863A-545C24B8DFBD",
-          "formats": [],
-          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -23528,21 +23298,12 @@
       "screenings": [
         {
           "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "18:15",
-          "display_time": "6:15 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=A739BC88-65BC-40DB-B2DA-151A3234CCE5",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "bfi",
           "date": "2026-12-17",
           "time": "12:10",
           "display_time": "12:10 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=8955D543-A47C-4114-BD4D-FABF48655F3B",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -23808,15 +23569,6 @@
       "film_url": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=83852C2A-D9BF-4DE8-9353-948A22D936E3",
       "synopsis": null,
       "screenings": [
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "20:40",
-          "display_time": "8:40 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=B50C8658-C5D0-4002-92DD-B438FDE4426C",
-          "formats": [],
-          "sold_out": false
-        },
         {
           "venue": "bfi",
           "date": "2026-12-27",
@@ -24313,7 +24065,7 @@
           "display_time": "2:50 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=E96AAD4C-8EAB-4992-9889-C51CEC443F30",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "venue": "bfi",
@@ -24635,24 +24387,6 @@
       "screenings": [
         {
           "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "14:30",
-          "display_time": "2:30 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=DE7DF32A-D2D2-4785-A1C6-6B53EC7C0311",
-          "formats": [],
-          "sold_out": true
-        },
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "21:10",
-          "display_time": "9:10 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=A5E41598-EF29-4A65-BB62-796866ECE7CD",
-          "formats": [],
-          "sold_out": false
-        },
-        {
-          "venue": "bfi",
           "date": "2026-12-17",
           "time": "14:45",
           "display_time": "2:45 pm",
@@ -24667,7 +24401,7 @@
           "display_time": "8:30 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=B10061C7-9449-46A5-AF8F-E14CBF8BC6FE",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -24946,7 +24680,7 @@
           "display_time": "5:40 pm",
           "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=394BAD20-E1E3-434A-B3F3-402DB0F6D5E3",
           "formats": [],
-          "sold_out": false
+          "sold_out": true
         },
         {
           "venue": "bfi",
@@ -25059,30 +24793,6 @@
       ],
       "venue": "bfi",
       "classic": true
-    },
-    {
-      "title": "The Quiet Girl",
-      "year": 2022,
-      "director": "Colm Bairéad",
-      "runtime": "95mins",
-      "country": null,
-      "certificate": "12A",
-      "poster": "https://image.tmdb.org/t/p/w500/6Njyz53N417cgxE0d7cBEWHUEjc.jpg",
-      "film_url": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=80861A36-4538-4957-9064-350C6448684D",
-      "synopsis": null,
-      "screenings": [
-        {
-          "venue": "bfi",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "display_time": "8:45 pm",
-          "booking_url": "https://whatson.bfi.org.uk/Online/seatSelect.asp?createBO::WSmap=1&BOparam::WSmap::loadBestAvailable::performance_ids=3521D7A8-3369-4611-9D84-8C8A5B3EF83B",
-          "formats": [],
-          "sold_out": false
-        }
-      ],
-      "venue": "bfi",
-      "classic": false
     },
     {
       "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
